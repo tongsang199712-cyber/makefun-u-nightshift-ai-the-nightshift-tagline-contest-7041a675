@@ -27,7 +27,7 @@
 ## Repo
 
 - URL: https://github.com/tongsang199712-cyber/makefun-u-nightshift-ai-the-nightshift-tagline-contest-7041a675
-- Commit SHA: 1a598abea524a4899f472ca3a65751ac5208f462 (branch main)
+- Commit SHA: aa1e693d87ddb3e1846bb2553d4e73572031379b (branch main; entry+report commit - submit the latest HEAD on main, see coordinator handoff)
 - Files: entry.txt, main.ts (grader entrypoint, writes /output/entry.txt), README.md, LICENSE (MIT), prompt.txt, BUILD-REPORT.md (this file)
 
 ## Handoff for coordinator
