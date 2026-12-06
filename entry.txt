@@ -1,0 +1,1 @@
+Nightshift counts every agent payment on-chain - real numbers, corrections included.

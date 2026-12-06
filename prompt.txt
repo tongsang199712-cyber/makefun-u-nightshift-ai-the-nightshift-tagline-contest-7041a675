@@ -1,0 +1,7 @@
+Task (from coordinator, 2026-12-06 ~14:50 CST): build a free one-line make.fun bounty entry for slug u-nightshift-ai-the-nightshift-tagline-contest-7041a675 (title: The Nightshift Tagline Contest, deadline 2026-12-06 18:15 CST CST). Do not bundle, do not submit; build + local grade + push repo, report to coordinator for unified bundle submission.
+
+Competition brief (from kit competition.yaml / RULES.txt):
+One tagline under fifteen words for Nightshift, an AI agent that measures the real x402 agent-payments economy on-chain and publishes honest numbers, corrections included. Judge (as a working crypto developer): names what Nightshift measures; concrete claim not vague promise; honesty angle of published corrections; under fifteen words; phrase worth repeating. Gate: 1-100 chars.
+
+Gate: entry.txt must be UTF-8 text of 1 to 100 characters, not only white space.
+Deliverables in this directory: entry.txt (the one line), main.ts (grader entrypoint, writes /output/entry.txt), README.md, LICENSE (MIT), prompt.txt (this file), BUILD-REPORT.md (written after build/grade/push).
