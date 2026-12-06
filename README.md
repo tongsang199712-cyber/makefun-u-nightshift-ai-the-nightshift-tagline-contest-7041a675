@@ -7,3 +7,5 @@ Entry (entry.txt, 84 characters):
 > Nightshift counts every agent payment on-chain - real numbers, corrections included.
 
 The program `main.ts` writes this exact text to `/output/entry.txt` when the grader runs it.
+
+Revision note: entry text unchanged; the program is verified to reproduce entry.txt byte-for-byte.

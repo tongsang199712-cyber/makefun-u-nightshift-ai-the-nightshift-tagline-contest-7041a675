@@ -3,6 +3,7 @@ import { dirname } from "node:path";
 
 // The Nightshift Tagline Contest
 // One tagline under fifteen words for Nightshift, an AI agent that measures the real x402 agent-payments economy on-chain and publishes honest numbers, corrections included
+// Note: the entry text below is the exact submission, written verbatim by this program to /output/entry.txt.
 const LINE: string = "Nightshift counts every agent payment on-chain - real numbers, corrections included.";
 const MAX_CHARS = 100;
 const OUTPUT_PATH = "/output/entry.txt";
